@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revisão - Sensores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <img src="img/Logo Sensores.png" alt="logo" id="logo">     
+            <h1 id="titulo">Tipos de Sensores</h1>
+        
+            <div class="status">
+                <span class="online"></span>
+                <p>Online</p>
+            </div>
+        </header>
+
+        <section class="section1">
+            <button onclick="atualizarDados()">Atualizar</button>
+            <select name="Sensores" id="filtroSensores">
+                <option value="" disabled selected>Filtro</option>
+                <option value="Temperatura">Sensor de Temperatura</option>
+                <option value="Umidade">Sensor de Umidade</option>
+                <option value="Pressao">Sensor de Pressão</option>
+            </select>
+        </section>
+
+        <section class="section2"></section>
+        <footer class="footer">
+            Direitos reservados pela instituição de ensino SENAI
+        </footer>
+    </div>
+</body>
+</html>

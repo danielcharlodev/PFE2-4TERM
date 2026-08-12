@@ -3,35 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Revisão - Sensores</title>
+    <title>Dashboard de Sensores</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
         <header class="header">
-            <img src="img/Logo Sensores.png" alt="logo" id="logo">     
-            <h1 id="titulo">Tipos de Sensores</h1>
-        
-            <div class="status">
-                <span class="online"></span>
-                <p>Online</p>
+            <img src="img/Logo Sensores.png" alt="Logo da aplicação" id="logo">
+            <h1 id="titulo">Dashboard de Sensores</h1>
+            <div class="status" id="statusConexao">
+                <span class="online" id="indicadorStatus"></span>
+                <p id="textoStatus">Online</p>
             </div>
         </header>
 
-        <section class="section1">
-            <button onclick="atualizarDados()">Atualizar</button>
-            <select name="Sensores" id="filtroSensores">
-                <option value="" disabled selected>Filtro</option>
-                <option value="Temperatura">Sensor de Temperatura</option>
-                <option value="Umidade">Sensor de Umidade</option>
-                <option value="Pressao">Sensor de Pressão</option>
-            </select>
-        </section>
+        <main class="main">
+            <section class="section1" aria-label="Filtros e Controles">
+                <button type="button" id="btnAtualizar">Atualizar dados</button>
+                <select name="filtroSensores" id="filtroSensores" aria-label="Filtrar sensores por tipo">
+                    <option value="Todos" selected>Todos</option>
+                    <option value="Temperatura">Temperatura</option>
+                    <option value="Umidade">Umidade</option>
+                    <option value="Pressão">Pressão</option>
+                </select>
+            </section>
 
-        <section class="section2"></section>
+            <section class="section2" id="gridSensores" aria-label="Grid de Sensores">
+                <!-- Cards renderizados dinamicamente via JavaScript -->
+            </section>
+        </main>
+
         <footer class="footer">
-            Direitos reservados pela instituição de ensino SENAI
+            <p>&copy; 2026 SENAI — Todos os direitos reservados.</p>
+            <p>Última atualização: <time id="ultimaAtualizacao">--:--:--</time></p>
         </footer>
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>

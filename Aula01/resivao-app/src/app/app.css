@@ -1,0 +1,6 @@
+.div_card {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 93px;
+    padding-top: 93px;
+}

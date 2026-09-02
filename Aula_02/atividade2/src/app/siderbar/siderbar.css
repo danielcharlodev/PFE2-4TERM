@@ -1,0 +1,31 @@
+.sidebar-content {
+	height: 100%;
+	padding: 24px 18px;
+	border: 1px solid #777777;
+	background: #e7e7e7;
+}
+
+.sidebar-title {
+	margin: 0 0 18px;
+	font-size: 1.3rem;
+	font-weight: 700;
+}
+
+nav {
+	display: grid;
+	gap: 8px;
+}
+
+a {
+	padding: 10px 12px;
+	color: #222222;
+	text-decoration: none;
+	border-left: 3px solid transparent;
+}
+
+a:hover,
+a.active {
+	border-left-color: #222222;
+	background: #ffffff;
+	font-weight: 700;
+}

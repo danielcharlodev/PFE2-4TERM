@@ -1,0 +1,49 @@
+.header-content {
+	min-height: 72px;
+	padding: 12px 20px;
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	border: 1px solid #777777;
+	background: #e7e7e7;
+}
+
+.brand-mark {
+	width: 42px;
+	height: 42px;
+	display: grid;
+	place-items: center;
+	background: #222222;
+	color: #ffffff;
+	font-size: 1.35rem;
+	font-weight: 700;
+}
+
+.eyebrow {
+	margin: 0;
+	color: #555555;
+	font-size: 0.75rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+}
+
+h1 {
+	margin: 2px 0 0;
+	font-size: 1.55rem;
+}
+
+nav {
+	margin-left: auto;
+	display: flex;
+	gap: 18px;
+}
+
+a {
+	color: #222222;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
